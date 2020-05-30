@@ -65,7 +65,7 @@ The following variables can be adapted from the defaults defined in `config.def.
 ## Author History patches
 - Julius Hülsmann - <juliusHuelsmann [at] gmail [dot] com>
 
-## Authors / Contributors Vim patch
+## Author / Contributors Vim patch
 - Julius Hülsmann - <juliusHuelsmann [at] gmail [dot] com>
 - [Kevin Velghe](https://github.com/paretje): Underline highlight fix
 
