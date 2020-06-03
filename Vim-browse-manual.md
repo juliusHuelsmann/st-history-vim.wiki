@@ -58,6 +58,7 @@ The following variables can be adapted from the defaults defined in `config.def.
 | `[CTRL]` `u` / `[CTRL` `d` |                  | scroll buffer half a screen up / down                                                              |
 | `[CTRL]` `b` / `[CTRL` `f` |                  | move cursor to the first / last line on the screen and scroll the buffer up / down                 |
 | y          |  `yank` | yank selection                         |
+| `[CTRL]` `h`  |   | hide cursor                         |
 | Custom commands            |                  | can be added to the variable `nmKeys` in the `config.def.h` combining the aforementioned commands. |
 
 
