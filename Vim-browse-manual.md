@@ -69,6 +69,6 @@ The following variables can be adapted from the defaults defined in `config.def.
 ## Author / Contributors Vim patch
 - Julius Hülsmann - <juliusHuelsmann [at] gmail [dot] com>
 - [Kevin Velghe](https://github.com/paretje): Underline highlight fix
-
+- [smartding](https://github.com/smartding): detect and fix clipboard bug
 
 
